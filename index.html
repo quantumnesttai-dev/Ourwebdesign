@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="logo-section">
+        <section class="logo-portion">
+            <img src="Logo_name__2_-removebg-preview.png" class="image">
+            <nav class="nav-content">
+                <li class="first">Top</li>
+                <li class="second">Contact us</li>
+                <li class="third">About us</li>
+                <li class="fourth">Sign up</li>
+            </nav>
+        </section>
+    </header>
+    <div class="slideshow-container">
+
+    <div class="slide fade">
+        <img src="1.jpg" class="image-1">
+        <div class="number-text">
+            <h1 class="image-1-header">Welcome to our Website</h1>
+            Unlock the power of automation. We design intelligent agents and automated workflows that reduce operational costs and give your business a competitive edge in today’s digital world.
+            <button href="#" class="btn-1">Know More</button>
+        </div>
+    </div>
+
+    <div class="slide fade">
+        <img src="2.jpg">
+        <div class="number-text">
+            <h1 class="image-2-header">About Us</h1>
+            mission is to bring smart automation to every business and improve efficiency.We build reliable AI workflows that reduce manual work and boost productivity.
+            <button href="#" class="btn-2">Know More</button>
+        </div>
+        <p></p>
+    </div>
+
+
+    <!-- Navigation -->
+    <a class="prev" onclick="plusSlides(-1)">❮</a>
+    <a class="next" onclick="plusSlides(1)">❯</a>
+
+</div>
+<script>
+let slideIndex = 0;
+showSlides();
+
+function plusSlides(n) {
+    slideIndex += n;
+    showSlides();
+}
+
+function showSlides() {
+    let slides = document.getElementsByClassName("slide");
+
+    if (slideIndex >= slides.length) slideIndex = 0;
+    if (slideIndex < 0) slideIndex = slides.length - 1;
+
+    for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+    }
+
+    slides[slideIndex].style.display = "block";
+}
+
+// Auto slide every 3 seconds
+setInterval(() => {
+    slideIndex++;
+    showSlides();
+}, 10000);
+</script>
+
+<footer class="footer">
+  <div class="footer-container">
+      
+    <div class="footer-section">
+      <h3>QuantumNest.AI</h3>
+      <p>AI-driven automation and workflow solutions for modern businesses.</p>
+    </div>
+
+    <div class="footer-section">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#privacy">Privacy Policy</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h4>Contact Us</h4>
+      <p>Email: your@email.com</p>
+      <p>Phone: +91 98765 43210</p>
+      <p>Location: Bengaluru, India</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 QuantumNest.AI . All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
+
+
+
+
+<!-- <section class="mid-level">
+    <div class="bodyimg-text">
+        <img src="dark.jpeg" class="image-mid">
+    </div>
+</section> -->

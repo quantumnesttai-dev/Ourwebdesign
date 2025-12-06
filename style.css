@@ -1,0 +1,235 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.logo-section{
+    background: #6F00FF;
+    padding: 20px;
+}
+.image{
+    padding-top: 15px;
+    height: 40px;
+    margin-left: 30px;
+    /* margin-right: 30px; */
+}
+.logo-portion{
+    display: flex;
+}
+
+.nav-content{
+    margin-top: 10px;
+    font-weight: 500;
+    /* padding-top: 60px; */
+    display: flex;
+    list-style-type: none;
+    gap: 40px;
+    margin-left: 800px;
+    font-size: 20px;
+    padding: 10px;
+    color: #ccc;
+    font-family: Roboto;
+    transition: 0.3s;
+}
+
+.nav-content .first:hover{
+    color: black;
+    ;
+}
+
+.nav-content .second:hover{
+    color: black;
+}
+
+.nav-content .third:hover{
+    color: black;
+}
+/* .mid-level .bodyimg-text{
+    padding-top: 10px;
+    margin-left: 10px;
+    align-content: center;
+}
+.image-mid{
+    width: 900px;
+} */
+
+.slideshow-container {
+    padding: 10px;
+    width: 1500px;
+    height: 600px;
+    position: relative;
+    margin: auto;
+    overflow: hidden;
+}
+body{
+    background-color: black;
+}
+.slide {
+    display: none;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Slide number */
+.number-text {
+    align-content: center;
+    position: absolute;
+    top: 450px;
+    left: 50px;
+    padding: 5px 10px;
+    color: white;
+    background: black;
+    border-radius: 5px;
+    font-family: Roboto;
+    text-shadow: black;
+}
+
+/* Buttons */
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    padding: 16px;
+    font-size: 25px;
+    color: white;
+    background: rgba(4, 33, 255, 0.4);
+    border-radius: 5px;
+    user-select: none;
+    transform: translateY(-50%);
+}
+
+.next { right: 10px; }
+.prev { left: 10px; }
+
+/* Animation */
+.fade {
+    animation: fadeEffect 1s ease-in-out;
+}
+.number-text{
+    margin-left: 720px;
+    margin-right: 50px;
+    font-weight: bold;
+}
+
+.number-text .image-1-header{
+    color: white;
+    font-family: Roboto;
+    font-size: 45px;
+}
+
+.number-text .btn-1{
+    margin-left: 550px;
+    padding: 10px;
+    transition: 0.5s;
+    /* color: black; */
+    margin-top: 10px;
+    padding-left: 10px;
+}
+
+.number-text .btn-1:hover{
+    background-color: green;
+}
+
+.number-text .image-2-header{
+    color: white;
+    font-family: Roboto;
+    font-size: 45px;
+}
+
+.number-text .btn-2{
+    margin-left: 550px;
+    padding: 10px;
+    transition: 0.5s;
+    /* color: black; */
+    margin-top: 3px;
+    padding-left: 10px;
+}
+
+.number-text .btn-2:hover{
+    background-color: green;
+}
+
+.number-text .image-1-header{
+    margin-left: 100px;
+}
+
+.number-text .image-2-header{
+    margin-left: 250px;
+}
+
+.footer {
+    background: #0f0f0f;
+    color: #dcdcdc;
+    padding: 40px 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-left: 200px;
+}
+
+.footer-section {
+    width: 30%;
+    min-width: 200px;
+    margin-bottom: 20px;
+    /* margin-left: 80px; */
+}
+
+.footer h3, .footer h4 {
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.footer-section p {
+    color: #c0c0c0;
+    font-size: 14px;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 8px;
+}
+
+.footer-section ul li a {
+    color: #c0c0c0;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+    color: #ffffff;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #333;
+    padding-top: 15px;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #aaaaaa;
+}
+
+
+@keyframes fadeEffect {
+    from { opacity: 0.4 }
+    to { opacity: 1 }
+}
+
